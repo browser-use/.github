@@ -4,16 +4,16 @@
 
 <br />
 
-# Browser Use | Web Agents & Browser Infrastructure
+# Browser Use | Stealth browser infrastructure for AI agents
 
 [![Cloud](https://img.shields.io/badge/Cloud-☁️-blue)](https://cloud.browser-use.com)
 [![Twitter Follow](https://img.shields.io/twitter/follow/browser_use?style=social)](https://x.com/browser_use)
 
-Browser Use helps teams automate work on the web with open-source tools, fully hosted AI agents, and affordable, stealthy browser infrastructure.
+Browser Use is stealth browser infrastructure for AI agents: [90.5% through bot walls on Stealth Bench V2, #1 of 7](https://browser-use.com/benchmarks/browsers). Run cloud browsers from your own code, hand tasks to hosted agents, or start from our open-source tools.
 
-## Hosted agents and browser infrastructure
+## Browser infrastructure and hosted agents
 
-- **[Browser Use Agents](https://browser-use.com/web-agents):** Fully hosted agents that turn natural-language instructions into completed browser tasks and structured data.
 - **[Browser Infrastructure](https://browser-use.com/stealth-browsers):** Affordable stealth browsers with proxies and automatic CAPTCHA solving. Works with Playwright and Puppeteer.
+- **[Browser Use Agents](https://browser-use.com/web-agents):** Fully hosted agents that turn natural-language instructions into completed browser tasks and structured data.
 
 **[Get started on Browser Use Cloud →](https://cloud.browser-use.com)**
