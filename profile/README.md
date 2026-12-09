@@ -9,7 +9,7 @@
 [![Cloud](https://img.shields.io/badge/Cloud-☁️-blue)](https://cloud.browser-use.com)
 [![Twitter Follow](https://img.shields.io/twitter/follow/browser_use?style=social)](https://x.com/browser_use)
 
-Browser Use is stealth browser infrastructure for AI agents: [90.5% through bot walls on Stealth Bench V2, #1 of 7](https://browser-use.com/benchmarks/browsers). Run cloud browsers from your own code, hand tasks to hosted agents, or start from our open-source tools.
+Browser Use is stealth browser infrastructure for AI agents: [97.6% on Stealth Bench V2](https://browser-use.com/benchmarks/browsers), #1 on [BrowserArena](https://www.browserarena.ai/stealth) and [ComputeSDK](https://www.computesdk.com/benchmarks/browsers/protected-sites). Run cloud browsers from your own code, hand tasks to hosted agents, or start from our open-source tools.
 
 ## Browser infrastructure and hosted agents
 
